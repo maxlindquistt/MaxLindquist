@@ -19,17 +19,26 @@ const backendTechStack: string[] = [
     'Python',
     'Node.js',
     'Express',
+    'Fastify',
     'MongoDB',
     'PostgreSQL',
+    'SQLite',
+    'Redis',
+    'Socket.IO',
+    'MQTT',
 ];
 
 const otherTechStack: string[] = [
     'Git & GitHub',
     'RESTful APIs',
     'Docker',
+    'Kubernetes',
+    'CI/CD',
     'Terraform',
     'Ansible',
     'OpenStack',
+    'Vitest',
+    'Postman',
 ];
 
 const logosPairs: { [key: string]: string } = {
@@ -55,6 +64,15 @@ const logosPairs: { [key: string]: string } = {
     'Vite': '/vite-logo.svg',
     'PostgreSQL': '/postgresql-logo.svg',
     'OpenStack': '/openstack-logo.svg',
+    'Fastify': '/fastify-logo.svg',
+    'SQLite': '/sqlite-logo.svg',
+    'Redis': '/redis-logo.svg',
+    'Socket.IO': '/socketio-logo.svg',
+    'MQTT': '/mqtt-logo.svg',
+    'Kubernetes': '/kubernetes-logo.svg',
+    'CI/CD': '/cicd-logo.svg',
+    'Vitest': '/vitest-logo.svg',
+    'Postman': '/postman-logo.svg',
 }
 
 const techGroups: { id: string; label: string; items: string[] }[] = [

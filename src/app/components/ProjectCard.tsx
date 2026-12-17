@@ -21,6 +21,10 @@ const techLogos: Record<string, string> = {
     "Ansible": "/ansible-logo.svg",
     "Docker": "/docker-logo.svg",
     "MongoDB": "/mongodb-logo.svg",
+    "Go": "/go-logo.svg",
+    "Next.js": "/nextjs-logo.svg",
+    "PostgreSQL": "/postgresql-logo.svg",
+    "OpenStack": "/openstack-logo.svg",
 };
 
 function ProjectMedia({ project }: { project: Project }) {
@@ -28,7 +32,7 @@ function ProjectMedia({ project }: { project: Project }) {
         return (
             <Image
                 src={project.image}
-                alt={`Screenshot of the ${project.title} website`}
+                alt={project.imageAlt ?? `Screenshot of the ${project.title} website`}
                 width={1280}
                 height={800}
                 sizes="(min-width: 1152px) 528px, (min-width: 1024px) 45vw, 100vw"

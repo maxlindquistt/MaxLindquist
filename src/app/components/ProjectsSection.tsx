@@ -9,7 +9,7 @@ export default function ProjectsSection() {
         <section id="projects" aria-labelledby="projects-heading" className="p-6 my-12 bg-white border border-gray-100 shadow-md rounded-lg">
             <Reveal direction="left"><h2 id="projects-heading" className="text-2xl font-bold mb-2">Featured projects</h2></Reveal>
             <Reveal direction="left" delay={100}>
-                <p className="mb-6 text-gray-700">A few things I&apos;ve built, from a live client website to cloud infrastructure.</p>
+                <p className="mb-6 text-gray-700">A few things I&apos;ve built, from a live marketplace to a Kubernetes cluster.</p>
             </Reveal>
 
             <ul className="grid grid-cols-1 gap-6 lg:grid-cols-2">
